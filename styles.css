@@ -60,3 +60,56 @@ h1 {
     margin: 0 15px 20px;
     color: #555;
 }
+
+
+
+
+
+/* Estilos para la tabla */
+.table-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.table-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a2a3a;
+}
+
+.table-container {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #1569a8;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #968d8d;
+}
+
+@media (max-width: 768px) {
+    th, td {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+}
