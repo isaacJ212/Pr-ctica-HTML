@@ -1,17 +1,27 @@
-Instrucciones
-Estableciendo manejo de versión con Github realizar las siguientes tareas:
+# Práctica: Manejo de Versiones con GitHub
 
-Establecer una pagina de presentación de productos (Card: Titulo, Descripción, Imagen)
-Establecer una Tabla de Datos usando HTML (Considerar 6-8 Filas)
-Establecer un menú de navegación sencillo.
+## 📌 Descripción del proyecto
 
-De manera individual realizar lo siguiente:
+Página web que incluye:
+- **Tarjetas de productos** (card) con título, descripción e imagen.
+- **Tabla de datos** con 6‑8 filas.
+- **Menú de navegación** sencillo.
 
-Crear un repositorio.
-Generar un commit por cada asignacion.
-Crear una rama por cada asignación.
-Efectuar una Pull Request (Opcional)
-Enviar invitación al Usuario SamuelUnan
+Desarrollado como ejercicio para aplicar control de versiones con Git y GitHub.
 
-Observaciones:
-Evitar contenido duplicado entre miembros del mismo equipo integrador.
+
+
+## 🌿 Flujo de trabajo con Git
+
+Se siguió el siguiente esquema:
+
+1. **Repositorio creado** en GitHub: `isaacJ212/Pr-ctica-HTML`.
+2. **Ramas por asignación**:
+   - `feature/cards` – Agrega las tarjetas de productos.
+   - `feature/table` – Agrega la tabla de datos.
+   - `feature/menu` – Agrega el menú de navegación.
+3. **Commits por asignación**: cada rama contiene un commit significativo con los cambios correspondientes.
+4. **Pull Requests** (opcional): se fusionaron las ramas mediante PR hacia `main`.
+5. **Invitación al colaborador**: se envió invitación al usuario **SamuelUnan**.
+
+

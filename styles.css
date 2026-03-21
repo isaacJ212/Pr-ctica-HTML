@@ -60,3 +60,102 @@ h1 {
     margin: 0 15px 20px;
     color: #555;
 }
+
+
+
+
+
+/* Estilos para la tabla */
+.table-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.table-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a2a3a;
+}
+
+.table-container {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #1569a8;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #968d8d;
+}
+
+@media (max-width: 768px) {
+    th, td {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+}
+
+
+
+/* Menú de navegación */
+.main-nav {
+    background-color: #0b3b5f;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav li {
+    margin: 0;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.2s;
+    border-radius: 4px;
+}
+
+.main-nav a:hover {
+    background-color: #1e5a7a;
+    text-decoration: none;
+}
+
+/* Responsive: menú en columna en móviles */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+}
